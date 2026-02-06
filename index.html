@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Para Maria ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sacramento&family=Pacifico&family=Quicksand:wght@500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="bg-music" loop>
+        <source src="https://cdn.pixabay.com/download/audio/2022/10/14/audio_9939f792cb.mp3?filename=romantic-piano-12345.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio.
+    </audio>
+
+    <div id="particles-container" class="parallax-layer" data-speed="2"></div>
+
+    <div class="film-strip-container left-strip parallax-layer" data-speed="-1">
+        <div class="film-scroll scroll-down">
+            <div class="film-frame"><img src="fotos/1 (1).jpg" alt="Foto"></div>
+            <div class="film-frame"><img src="fotos/1 (2).jpg" alt="Foto"></div>
+            <div class="film-frame"><img src="fotos/1 (3).jpg" alt="Foto"></div>
+            <div class="film-frame"><img src="fotos/1 (4).jpg" alt="Foto"></div>
+            <div class="film-frame"><img src="fotos/1 (5).jpg" alt="Foto"></div>
+            <div class="film-frame"><img src="fotos/1 (1).jpg" alt="Foto"></div>
+            <div class="film-frame"><img src="fotos/1 (2).jpg" alt="Foto"></div>
+            <div class="film-frame"><img src="fotos/1 (3).jpg" alt="Foto"></div>
+            <div class="film-frame"><img src="fotos/1 (4).jpg" alt="Foto"></div>
+            <div class="film-frame"><img src="fotos/1 (5).jpg" alt="Foto"></div>
+        </div>
+    </div>
+
+    <div class="film-strip-container right-strip parallax-layer" data-speed="-1">
+        <div class="film-scroll scroll-up">
+            <div class="film-frame"><img src="fotos/1 (6).jpg" alt="Foto"></div>
+            <div class="film-frame"><img src="fotos/1 (7).jpg" alt="Foto"></div>
+            <div class="film-frame"><img src="fotos/1 (8).jpg" alt="Foto"></div>
+            <div class="film-frame"><img src="fotos/1 (9).jpg" alt="Foto"></div>
+            <div class="film-frame"><img src="fotos/1 (10).jpg" alt="Foto"></div>
+            <div class="film-frame"><img src="fotos/1 (6).jpg" alt="Foto"></div>
+            <div class="film-frame"><img src="fotos/1 (7).jpg" alt="Foto"></div>
+            <div class="film-frame"><img src="fotos/1 (8).jpg" alt="Foto"></div>
+            <div class="film-frame"><img src="fotos/1 (9).jpg" alt="Foto"></div>
+            <div class="film-frame"><img src="fotos/1 (10).jpg" alt="Foto"></div>
+        </div>
+    </div>
+
+    <div class="controls-container">
+        <div class="control-btn" onclick="toggleTheme()"><i class="fa-solid fa-moon" id="theme-icon"></i></div>
+        <div class="control-btn" onclick="toggleMute()"><i class="fa-solid fa-volume-high" id="music-icon"></i></div>
+        <div class="control-btn" onclick="resetPage()"><i class="fa-solid fa-rotate-right"></i></div>
+    </div>
+
+    <div class="container" id="screen-envelope">
+        <div class="header">
+            <div class="sub-header"><span class="cursive-text">Querida:</span></div>
+            <h1 class="name-title">Maria</h1>
+        </div>
+        <div class="quote-box">
+            <p>Me dijiste que te escribiera algo<br>memorable,<br>así que, aquí está..</p>
+        </div>
+        <div class="envelope-wrapper">
+            <div class="envelope">
+                <div class="back"></div>
+                <div class="front"></div>
+                <div class="top-flap"></div>
+                <div class="envelope-overlay" onclick="goToLetter()">
+                    <button class="open-btn">TOCA PARA ABRIR<div class="btn-glow"></div></button>
+                    <div class="heart-seal"><span>♥</span></div>
+                </div>
+            </div>
+            <p class="footer-text">Hecho con amor y mucha ilusión ❤️</p>
+        </div>
+    </div>
+
+    <div class="paper-container hidden" id="screen-letter">
+        <div class="parchment">
+            <div class="parchment-content">
+                <h2 class="readable-title">Mi Amor,</h2>
+                <p>"Desde que llegaste, todo se siente más ligero y divertido. Me encanta que seas mi lugar seguro y que siempre encuentres la forma de hacerme sentir bien. Quiero prometerte que voy a estar a tu lado en cada paso que demos, cuidándote y haciéndote reír como siempre. Gracias por ser única y por elegirme todos los días. Eres lo mejor de mi mundo pos siempre mi princesa pichi bonita."
+                <br>
+                <p class="signature">💖 Te amo infinitamente 💖</p>
+                <button class="path-btn" onclick="goToGallery()">Nuestro Camino 🌹</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="gallery-container hidden" id="screen-gallery">
+        <h1 class="gallery-title">Tesoros a tu Lado</h1>
+        <div class="photo-grid">
+            <div class="photo-item" onclick="openLightbox(this)" data-title="De nuestras primeras citas" data-caption="Recuerdo que ese día fue un día muy bonito porque fue de las primeras citas más formales que tuvimos y la verdad que me la pase muy muy bien a tu lado."><img src="fotos/2.4.jpg" alt="Foto"></div>
+            <div class="photo-item" onclick="openLightbox(this)" data-title="Fiesta de Disfrases" data-caption="Realmente muy bonito nuestro disfraz, aparte de que estuvimos demasiado tiempo buscando que ponernos, pero al final quedo bello bello"><img src="fotos/2.6.jpg" alt="Foto"></div>
+            <div class="photo-item" onclick="openLightbox(this)" data-title="Nuestras aventuras mágicas en Mérida" data-caption="Lo más bonito de las estancias sin duda fue ser una pareja tranquilita conociendo Mérida, que rico postre nos comimos ese día jajaja"><img src="fotos/2.1 (2).jpg" alt="Foto"></div>
+            <div class="photo-item" onclick="openLightbox(this)" data-title="Proyecto Ganador" data-caption="De los recuerdos más bellos la verdad, fue todo mágico, inesperado.Llevo muchos gritos, peleas, esfuerzos, estrés pero me encanto hacer equipo con mi princesa, tu lo teórico, yo lo práctico siempre."><img src="fotos/2.1.jpg" alt="Foto"></div>
+            <div class="photo-item" onclick="openLightbox(this)" data-title="Foto de graduación" data-caption="Después de muchisimo tiempo al fin logramos nuestro objetivo. Es de las veces realmente que inspirabas una energía demasiado bonita. La felicidad en tu carita no tiene precio bebe hermosa"><img src="fotos/2.jpg" alt="Foto"></div>
+            <div class="photo-item" onclick="openLightbox(this)" data-title="Vida en Guadalajara" data-caption="Los cuatro meses en donde más nos llevamos aprendizajes de vida, buenas y malas, pero sin duda lo mejor es conocer a fondo a la mujer que me acompañará para toda la vida. Y sin duda esta es mi foto favorita jajaja."><img src="fotos/2.3.jpg" alt="Foto"></div>
+            <div class="photo-item" onclick="openLightbox(this)" data-title="Viaje de Biomedicos" data-caption="Bonitas experiencias que vivimos juntitos bebe, nuevas travesias y nuevos mundos."><img src="fotos/8.jpg" alt="Foto"></div>
+            <div class="photo-item" onclick="openLightbox(this)" data-title="Mi foto favorita" data-caption="Sin duda alguna, la mejor de las fotos que tenemos, simplemente me encanta."><img src="fotos/9.jpg" alt="Foto"></div>
+        </div>
+        
+        <div class="activities-menu">
+            <button class="path-btn" style="background:#ff9f1c;" onclick="openScanner()">Test Amor 👆</button>
+            <button class="path-btn" style="background:#2ec4b6;" onclick="openJukebox()">Rockola 🎤</button>
+            <button class="path-btn" onclick="goToMailbox()">Cartitas 💌</button>
+        </div>
+    </div>
+
+    <div class="mailbox-container hidden" id="screen-mailbox">
+        <div class="decor-heart h1">♥</div>
+        <div class="decor-heart h2">♥</div>
+
+        <h1 class="mailbox-title">BUZÓN</h1>
+        <h2 class="mailbox-subtitle">de cartas</h2>
+
+        <div class="mailbox-wrapper">
+            <div class="mailbox-body">
+                <div class="mailbox-slot"></div>
+                <div class="mailbox-text">P<span style="font-size:0.8em">♥</span>ST</div>
+                <div class="mailbox-door" id="mailbox-door">
+                    <div class="key-hole" id="key-hole-target"></div>
+                </div>
+            </div>
+            <div class="mailbox-stand"></div>
+        </div>
+
+        <p class="game-instruction" id="instruction-text">Arrastra la llave correcta a la cerradura 🗝️</p>
+        
+        <div class="organized-keys" id="keys-container"></div>
+
+        <div class="notes-overlay hidden" id="notes-wall">
+            <h2 class="notes-title">Cosas que amo de ti...</h2>
+            <div class="swiper-container">
+                <div class="tinder-card" id="active-card">
+                    <p class="note-text" id="card-text"></p>
+                    <div class="sticker-box">
+                        <img id="card-sticker" src="" alt="Sticker">
+                    </div>
+                </div>
+            </div>
+            <div class="swipe-controls">
+                <button class="swipe-btn prev" onclick="prevCard()"><i class="fa-solid fa-arrow-left"></i></button>
+                <button class="swipe-btn next" onclick="nextCard()"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+            <p class="swipe-hint">Usa las flechas o desliza ❤️</p>
+            <button class="secret-btn" onclick="goToSecret()">Secreto 🤫</button>
+        </div>
+    </div>
+
+    <div class="secret-container hidden" id="screen-secret">
+        <div class="lock-wrapper">
+            <h2 class="lock-title">Zona Privada 🔒</h2>
+            <div class="code-display" id="code-display">
+                <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+                <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+            </div>
+            <button class="hint-btn" onclick="revealHint()"><i class="fa-regular fa-lightbulb"></i> Pista (<span id="hint-count">1</span>/3)</button>
+            <div class="hint-text" id="hint-text">...</div>
+            <div class="keypad">
+                <button class="key-num" onclick="addDigit(1)">1</button><button class="key-num" onclick="addDigit(2)">2</button><button class="key-num" onclick="addDigit(3)">3</button>
+                <button class="key-num" onclick="addDigit(4)">4</button><button class="key-num" onclick="addDigit(5)">5</button><button class="key-num" onclick="addDigit(6)">6</button>
+                <button class="key-num" onclick="addDigit(7)">7</button><button class="key-num" onclick="addDigit(8)">8</button><button class="key-num" onclick="addDigit(9)">9</button>
+                <button class="key-num empty"></button><button class="key-num" onclick="addDigit(0)">0</button><button class="key-num delete" onclick="deleteDigit()">⌫</button>
+            </div>
+        </div>
+
+        <div class="unlocked-content hidden" id="unlocked-content">
+            <h1 class="unlocked-title">¡Lo lograste! 🎉</h1>
+            <div class="final-letter-box">
+                <p>Amor mío, mi pichilina, mi princesa,,</p>
+                <p>Si has llegado hasta aquí es porque conoces bien nuestra historia. Esta fecha (20/01/24) marca el inicio de la mejor etapa de mi vida.</p>
+                
+                <div class="love-timer" id="love-timer">
+                    <div class="timer-item"><span id="t-days">0</span><small>Días</small></div>
+                    <div class="timer-item"><span id="t-hours">0</span><small>Hrs</small></div>
+                    <div class="timer-item"><span id="t-minutes">0</span><small>Min</small></div>
+                    <div class="timer-item"><span id="t-seconds">0</span><small>Seg</small></div>
+                </div>
+
+                <p>Gracias por cada segundo, por cada sonrisa y por todo este tiempo juntos. Eres mi presente y quiero que seas mi futuro.</p>
+                
+                <button class="path-btn" style="width:100%; margin-top:20px; background:#ff4d6d;" onclick="goToValentine()">Una preguntita... 👀</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="valentine-container hidden" id="screen-valentine">
+        <h1 class="valentine-title">¿Quieres ser mi San Valentín?</h1>
+        <div class="valentine-gif">
+            <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3Z5MG54aW54aW54aW54aW54aW54aW54aW54aW54aW54aSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/cLS1cfxvGOPVpf9g3y/giphy.gif" alt="Cute">
+        </div>
+        
+        <p id="destiny-text" class="destiny-message hidden">¡Parece que el destino quiere que digas que SÍ! 😍</p>
+        
+        <div class="valentine-buttons">
+            <button id="btn-yes" class="val-btn yes" onclick="sayYes()">SÍ</button>
+            <button id="btn-no" class="val-btn no" onclick="moveNo()">No</button>
+        </div>
+        
+        <div id="success-screen" class="hidden">
+            <h1 class="success-title">¡SABÍA QUE DIRÍAS QUE SÍ! 💖</h1>
+            <p class="success-subtitle">Me haces el hombre más feliz del mundo. Te amo mucho, mi niña preciosa. 🌹</p>
+            <button class="path-btn" style="background:#ff85a1;" onclick="resetPage()">Volver a empezar ↺</button>
+        </div>
+    </div>
+
+    <div id="jukebox-modal" class="lightbox hidden" onclick="closeModal('jukebox-modal')">
+        <div class="jukebox-content" onclick="event.stopPropagation()">
+            <h2 class="jukebox-title">Rockola 🎶</h2>
+            <div class="jukebox-grid">
+                <div class="audio-item" onclick="playAudio('audio1')">
+                    <div class="play-icon"><i class="fa-solid fa-play"></i></div>
+                    <span>Te amo</span>
+                    <audio id="audio1" src="audios/teamo.mp3"></audio>
+                </div>
+                <div class="audio-item" onclick="playAudio('audio2')">
+                    <div class="play-icon"><i class="fa-solid fa-play"></i></div>
+                    <span>Besos</span>
+                    <audio id="audio2" src="audios/besos.mp3"></audio>
+                </div>
+                <div class="audio-item" onclick="playAudio('audio3')">
+                    <div class="play-icon"><i class="fa-solid fa-play"></i></div>
+                    <span>Buenas noches</span>
+                    <audio id="audio3" src="audios/buenasnoches.mp3"></audio>
+                </div>
+                <div class="audio-item" onclick="playAudio('audio4')">
+                    <div class="play-icon"><i class="fa-solid fa-play"></i></div>
+                    <span>Buenos días</span>
+                    <audio id="audio4" src="audios/buenosdias.mp3"></audio>
+                </div>
+                <div class="audio-item" onclick="playAudio('audio5')">
+                    <div class="play-icon"><i class="fa-solid fa-play"></i></div>
+                    <span>Pichi</span>
+                    <audio id="audio5" src="audios/pichi.mp3"></audio>
+                </div>
+                <div class="audio-item" onclick="playAudio('audio6')">
+                    <div class="play-icon"><i class="fa-solid fa-play"></i></div>
+                    <span>Guapa</span>
+                    <audio id="audio6" src="audios/guapa.mp3"></audio>
+                </div>
+            </div>
+            <button class="close-modal-btn" onclick="closeModal('jukebox-modal')">Cerrar</button>
+        </div>
+    </div>
+
+    <div id="scanner-modal" class="lightbox hidden" onclick="closeModal('scanner-modal')">
+        <div class="scanner-content" onclick="event.stopPropagation()">
+            <h2 class="scanner-title">Escáner</h2>
+            <div class="fingerprint-container" id="fingerprint-btn"><i class="fa-solid fa-fingerprint"></i><div class="scan-line"></div></div>
+            <div class="scan-progress"><div class="scan-bar" id="scan-bar"></div></div>
+            <p id="scan-status">Esperando huella...</p>
+            <div id="scan-result" class="hidden"><h3>💖 COMPATIBILIDAD: 1000% 💖</h3></div>
+            <button class="close-modal-btn" onclick="closeModal('scanner-modal')">Cerrar</button>
+        </div>
+    </div>
+
+    <div id="lightbox" class="lightbox hidden" onclick="closeLightbox()">
+        <span class="close-lightbox">&times;</span>
+        <div class="lightbox-content" onclick="event.stopPropagation()">
+            <h2 id="lightbox-title">Título</h2><div class="lightbox-body"><img id="lightbox-img"><p id="lightbox-caption"></p></div>
+        </div>
+    </div>
+
+    <div class="virtual-pet" onclick="petInteraction()">
+        <div class="speech-bubble hidden" id="pet-speech"></div>
+        <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHZ5MG54aW54aW54aW54aW54aW54aW54aW54aW54aW54aSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/MDJ9IbxxvDUQM/giphy.gif" alt="Pet">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
